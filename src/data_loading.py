@@ -17,6 +17,6 @@ def load_source_data(data_dir=PROJECT_ROOT / "data" / "raw"):
         raise FileNotFoundError(
             "Required source CSV files were not found:\n"
             + "\n".join(missing)
-            + f"\nPlace the three source files in {data_dir}."
+            + f"\nRun `python generate_data.py` to create them, or place the three source files in {data_dir}."
         )
     return tuple(pd.read_csv(paths[key]) for key in ("reports", "applications", "dependencies"))

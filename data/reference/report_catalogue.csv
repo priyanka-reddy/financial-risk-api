@@ -1,0 +1,151 @@
+Report_ID,Base_Report_Type,Report_Name,Regulator,Domain,Business_Segment,Frequency,Criticality
+R001,CRAR,Capital Adequacy (CRAR) Return – Retail Bank,Reserve Bank of India,Capital,Retail Bank,Monthly,High
+R002,CRAR,Capital Adequacy (CRAR) Return – Corporate Bank,Reserve Bank of India,Capital,Corporate Bank,Monthly,High
+R003,CRAR,Capital Adequacy (CRAR) Return – Treasury Entity,Reserve Bank of India,Capital,Treasury Entity,Monthly,High
+R004,CRAR,Capital Adequacy (CRAR) Return – Consolidated Bank,Reserve Bank of India,Capital,Consolidated Bank,Monthly,High
+R005,CET1,CET1 Capital Ratio Report – Retail Bank,Reserve Bank of India,Capital,Retail Bank,Monthly,High
+R006,CET1,CET1 Capital Ratio Report – Corporate Bank,Reserve Bank of India,Capital,Corporate Bank,Monthly,High
+R007,CET1,CET1 Capital Ratio Report – Treasury Entity,Reserve Bank of India,Capital,Treasury Entity,Monthly,High
+R008,CAPCOMP,Tier 1 / Total Capital Composition Report – Retail Bank,Reserve Bank of India,Capital,Retail Bank,Monthly,High
+R009,CAPCOMP,Tier 1 / Total Capital Composition Report – Corporate Bank,Reserve Bank of India,Capital,Corporate Bank,Monthly,High
+R010,CAPCOMP,Tier 1 / Total Capital Composition Report – Treasury Entity,Reserve Bank of India,Capital,Treasury Entity,Monthly,High
+R011,LEVR,Leverage Ratio Return – Retail Bank,Reserve Bank of India,Capital,Retail Bank,Monthly,High
+R012,LEVR,Leverage Ratio Return – Corporate Bank,Reserve Bank of India,Capital,Corporate Bank,Monthly,High
+R013,LEVR,Leverage Ratio Return – Treasury Entity,Reserve Bank of India,Capital,Treasury Entity,Monthly,High
+R014,RWA,Risk Weighted Assets Summary – Retail Bank,Reserve Bank of India,Capital,Retail Bank,Monthly,High
+R015,RWA,Risk Weighted Assets Summary – Corporate Bank,Reserve Bank of India,Capital,Corporate Bank,Monthly,High
+R016,RWA,Risk Weighted Assets Summary – Treasury Entity,Reserve Bank of India,Capital,Treasury Entity,Monthly,High
+R017,RWA,Risk Weighted Assets Summary – Consolidated Bank,Reserve Bank of India,Capital,Consolidated Bank,Monthly,High
+R018,PILLAR3,Basel Pillar 3 Disclosure Pack – Retail Bank,Reserve Bank of India,Capital,Retail Bank,Quarterly,High
+R019,PILLAR3,Basel Pillar 3 Disclosure Pack – Corporate Bank,Reserve Bank of India,Capital,Corporate Bank,Quarterly,High
+R020,PILLAR3,Basel Pillar 3 Disclosure Pack – Treasury Entity,Reserve Bank of India,Capital,Treasury Entity,Quarterly,High
+R021,LCR,Liquidity Coverage Ratio (LCR) Report – Domestic Book,Reserve Bank of India,Liquidity,Domestic Book,Daily,High
+R022,LCR,Liquidity Coverage Ratio (LCR) Report – Foreign Currency Book,Reserve Bank of India,Liquidity,Foreign Currency Book,Daily,High
+R023,LCR,Liquidity Coverage Ratio (LCR) Report – Treasury Entity,Reserve Bank of India,Liquidity,Treasury Entity,Daily,High
+R024,LCR,Liquidity Coverage Ratio (LCR) Report – Consolidated Bank,Reserve Bank of India,Liquidity,Consolidated Bank,Daily,High
+R025,NSFR,Net Stable Funding Ratio (NSFR) Report – Domestic Book,Reserve Bank of India,Liquidity,Domestic Book,Monthly,High
+R026,NSFR,Net Stable Funding Ratio (NSFR) Report – Foreign Currency Book,Reserve Bank of India,Liquidity,Foreign Currency Book,Monthly,High
+R027,NSFR,Net Stable Funding Ratio (NSFR) Report – Treasury Entity,Reserve Bank of India,Liquidity,Treasury Entity,Monthly,High
+R028,NSFR,Net Stable Funding Ratio (NSFR) Report – Consolidated Bank,Reserve Bank of India,Liquidity,Consolidated Bank,Monthly,High
+R029,SLIQ,Structural Liquidity / Maturity Gap Report – Domestic Book,Reserve Bank of India,Liquidity,Domestic Book,Monthly,High
+R030,SLIQ,Structural Liquidity / Maturity Gap Report – Foreign Currency Book,Reserve Bank of India,Liquidity,Foreign Currency Book,Monthly,High
+R031,SLIQ,Structural Liquidity / Maturity Gap Report – Treasury Entity,Reserve Bank of India,Liquidity,Treasury Entity,Monthly,High
+R032,SLIQ,Structural Liquidity / Maturity Gap Report – Consolidated Bank,Reserve Bank of India,Liquidity,Consolidated Bank,Monthly,High
+R033,DLIQ,Dynamic Liquidity Statement – Domestic Book,Reserve Bank of India,Liquidity,Domestic Book,Weekly,High
+R034,DLIQ,Dynamic Liquidity Statement – Foreign Currency Book,Reserve Bank of India,Liquidity,Foreign Currency Book,Weekly,High
+R035,DLIQ,Dynamic Liquidity Statement – Treasury Entity,Reserve Bank of India,Liquidity,Treasury Entity,Weekly,High
+R036,IRRBB,Interest Rate Risk in Banking Book (IRRBB) Report – Domestic Book,Reserve Bank of India,Liquidity,Domestic Book,Monthly,High
+R037,IRRBB,Interest Rate Risk in Banking Book (IRRBB) Report – Foreign Currency Book,Reserve Bank of India,Liquidity,Foreign Currency Book,Monthly,High
+R038,IRRBB,Interest Rate Risk in Banking Book (IRRBB) Report – Treasury Entity,Reserve Bank of India,Liquidity,Treasury Entity,Monthly,High
+R039,CRILC,CRILC Exposure Report – Retail Portfolio,Reserve Bank of India,Credit Risk,Retail Portfolio,Monthly,High
+R040,CRILC,CRILC Exposure Report – Corporate Portfolio,Reserve Bank of India,Credit Risk,Corporate Portfolio,Monthly,High
+R041,CRILC,CRILC Exposure Report – SME Portfolio,Reserve Bank of India,Credit Risk,SME Portfolio,Monthly,High
+R042,CRILC,CRILC Exposure Report – Agriculture Portfolio,Reserve Bank of India,Credit Risk,Agriculture Portfolio,Monthly,High
+R043,CRILC,CRILC Exposure Report – South Zone,Reserve Bank of India,Credit Risk,South Zone,Monthly,High
+R044,NPA,Non-Performing Assets (NPA) Classification Report – Retail Portfolio,Reserve Bank of India,Credit Risk,Retail Portfolio,Monthly,High
+R045,NPA,Non-Performing Assets (NPA) Classification Report – Corporate Portfolio,Reserve Bank of India,Credit Risk,Corporate Portfolio,Monthly,High
+R046,NPA,Non-Performing Assets (NPA) Classification Report – SME Portfolio,Reserve Bank of India,Credit Risk,SME Portfolio,Monthly,High
+R047,NPA,Non-Performing Assets (NPA) Classification Report – Agriculture Portfolio,Reserve Bank of India,Credit Risk,Agriculture Portfolio,Monthly,High
+R048,NPA,Non-Performing Assets (NPA) Classification Report – South Zone,Reserve Bank of India,Credit Risk,South Zone,Monthly,High
+R049,ECL,Provision Coverage & ECL Summary – Retail Portfolio,Reserve Bank of India,Credit Risk,Retail Portfolio,Monthly,High
+R050,ECL,Provision Coverage & ECL Summary – Corporate Portfolio,Reserve Bank of India,Credit Risk,Corporate Portfolio,Monthly,High
+R051,ECL,Provision Coverage & ECL Summary – SME Portfolio,Reserve Bank of India,Credit Risk,SME Portfolio,Monthly,High
+R052,ECL,Provision Coverage & ECL Summary – Agriculture Portfolio,Reserve Bank of India,Credit Risk,Agriculture Portfolio,Monthly,High
+R053,ECL,Provision Coverage & ECL Summary – South Zone,Reserve Bank of India,Credit Risk,South Zone,Monthly,High
+R054,SMA,SMA / Early Warning Account Monitoring Report – Retail Portfolio,Reserve Bank of India,Credit Risk,Retail Portfolio,Weekly,High
+R055,SMA,SMA / Early Warning Account Monitoring Report – Corporate Portfolio,Reserve Bank of India,Credit Risk,Corporate Portfolio,Weekly,High
+R056,SMA,SMA / Early Warning Account Monitoring Report – SME Portfolio,Reserve Bank of India,Credit Risk,SME Portfolio,Weekly,High
+R057,SMA,SMA / Early Warning Account Monitoring Report – Agriculture Portfolio,Reserve Bank of India,Credit Risk,Agriculture Portfolio,Weekly,High
+R058,SMA,SMA / Early Warning Account Monitoring Report – South Zone,Reserve Bank of India,Credit Risk,South Zone,Weekly,High
+R059,LEXP,Large Exposure / Single Borrower Exposure Report – Retail Portfolio,Reserve Bank of India,Credit Risk,Retail Portfolio,Monthly,High
+R060,LEXP,Large Exposure / Single Borrower Exposure Report – Corporate Portfolio,Reserve Bank of India,Credit Risk,Corporate Portfolio,Monthly,High
+R061,LEXP,Large Exposure / Single Borrower Exposure Report – SME Portfolio,Reserve Bank of India,Credit Risk,SME Portfolio,Monthly,High
+R062,LEXP,Large Exposure / Single Borrower Exposure Report – Agriculture Portfolio,Reserve Bank of India,Credit Risk,Agriculture Portfolio,Monthly,High
+R063,SECTOR,Sectoral Credit Concentration Report – Retail Portfolio,Reserve Bank of India,Credit Risk,Retail Portfolio,Monthly,Medium
+R064,SECTOR,Sectoral Credit Concentration Report – Corporate Portfolio,Reserve Bank of India,Credit Risk,Corporate Portfolio,Monthly,Medium
+R065,SECTOR,Sectoral Credit Concentration Report – SME Portfolio,Reserve Bank of India,Credit Risk,SME Portfolio,Monthly,Medium
+R066,SECTOR,Sectoral Credit Concentration Report – Agriculture Portfolio,Reserve Bank of India,Credit Risk,Agriculture Portfolio,Monthly,Medium
+R067,TBMR,Trading Book Market Risk Report – Treasury Front Office,Reserve Bank of India,Market Risk,Treasury Front Office,Daily,High
+R068,TBMR,Trading Book Market Risk Report – Treasury Mid Office,Reserve Bank of India,Market Risk,Treasury Mid Office,Daily,High
+R069,TBMR,Trading Book Market Risk Report – International Treasury,Reserve Bank of India,Market Risk,International Treasury,Daily,High
+R070,TBMR,Trading Book Market Risk Report – Consolidated Bank,Reserve Bank of India,Market Risk,Consolidated Bank,Daily,High
+R071,FXPOS,FX Open Position & Currency Exposure Report – Treasury Front Office,Reserve Bank of India,Market Risk,Treasury Front Office,Daily,High
+R072,FXPOS,FX Open Position & Currency Exposure Report – Treasury Mid Office,Reserve Bank of India,Market Risk,Treasury Mid Office,Daily,High
+R073,FXPOS,FX Open Position & Currency Exposure Report – International Treasury,Reserve Bank of India,Market Risk,International Treasury,Daily,High
+R074,FXPOS,FX Open Position & Currency Exposure Report – Consolidated Bank,Reserve Bank of India,Market Risk,Consolidated Bank,Daily,High
+R075,INVVAL,Investment Portfolio Valuation Report – Domestic Treasury,Reserve Bank of India,Treasury,Domestic Treasury,Daily,Medium
+R076,INVVAL,Investment Portfolio Valuation Report – International Treasury,Reserve Bank of India,Treasury,International Treasury,Daily,Medium
+R077,INVVAL,Investment Portfolio Valuation Report – SLR Portfolio,Reserve Bank of India,Treasury,SLR Portfolio,Daily,Medium
+R078,INVVAL,Investment Portfolio Valuation Report – Consolidated Treasury,Reserve Bank of India,Treasury,Consolidated Treasury,Daily,Medium
+R079,VAR,VaR / Stressed VaR Summary – Treasury Front Office,Reserve Bank of India,Market Risk,Treasury Front Office,Daily,Medium
+R080,VAR,VaR / Stressed VaR Summary – Treasury Mid Office,Reserve Bank of India,Market Risk,Treasury Mid Office,Daily,Medium
+R081,VAR,VaR / Stressed VaR Summary – International Treasury,Reserve Bank of India,Market Risk,International Treasury,Daily,Medium
+R082,TLIMIT,Treasury Limit Breach & Exception Report – Domestic Treasury,Reserve Bank of India,Treasury,Domestic Treasury,Weekly,Medium
+R083,TLIMIT,Treasury Limit Breach & Exception Report – International Treasury,Reserve Bank of India,Treasury,International Treasury,Weekly,Medium
+R084,TLIMIT,Treasury Limit Breach & Exception Report – SLR Portfolio,Reserve Bank of India,Treasury,SLR Portfolio,Weekly,Medium
+R085,OPLOSS,Operational Loss Event Summary – Enterprise-wide,Reserve Bank of India,Operational Risk,Enterprise-wide,Monthly,Medium
+R086,OPLOSS,Operational Loss Event Summary – Retail Operations,Reserve Bank of India,Operational Risk,Retail Operations,Monthly,Medium
+R087,OPLOSS,Operational Loss Event Summary – Corporate Operations,Reserve Bank of India,Operational Risk,Corporate Operations,Monthly,Medium
+R088,KRI,Key Risk Indicator (KRI) Operational Risk Report – Enterprise-wide,Reserve Bank of India,Operational Risk,Enterprise-wide,Monthly,Medium
+R089,KRI,Key Risk Indicator (KRI) Operational Risk Report – Retail Operations,Reserve Bank of India,Operational Risk,Retail Operations,Monthly,Medium
+R090,KRI,Key Risk Indicator (KRI) Operational Risk Report – Corporate Operations,Reserve Bank of India,Operational Risk,Corporate Operations,Monthly,Medium
+R091,ITINC,IT System Availability & Incident Report – Core Banking Technology,Reserve Bank of India,Technology Risk,Core Banking Technology,Monthly,Medium
+R092,ITINC,IT System Availability & Incident Report – Payments Technology,Reserve Bank of India,Technology Risk,Payments Technology,Monthly,Medium
+R093,ITINC,IT System Availability & Incident Report – Digital Channels,Reserve Bank of India,Technology Risk,Digital Channels,Monthly,Medium
+R094,ITINC,IT System Availability & Incident Report – Enterprise Infrastructure,Reserve Bank of India,Technology Risk,Enterprise Infrastructure,Monthly,Medium
+R095,CYBER,Cyber Security Incident Reporting Pack – Enterprise-wide,Reserve Bank of India,Cyber Risk,Enterprise-wide,Monthly,High
+R096,CYBER,Cyber Security Incident Reporting Pack – Digital Banking,Reserve Bank of India,Cyber Risk,Digital Banking,Monthly,High
+R097,CYBER,Cyber Security Incident Reporting Pack – Payments & Cards,Reserve Bank of India,Cyber Risk,Payments & Cards,Monthly,High
+R098,BCP,Business Continuity / DR Readiness Report – Core Banking Technology,Reserve Bank of India,Technology Risk,Core Banking Technology,Quarterly,Medium
+R099,BCP,Business Continuity / DR Readiness Report – Payments Technology,Reserve Bank of India,Technology Risk,Payments Technology,Quarterly,Medium
+R100,BCP,Business Continuity / DR Readiness Report – Digital Channels,Reserve Bank of India,Technology Risk,Digital Channels,Quarterly,Medium
+R101,STR,Suspicious Transaction Report (STR) Summary – Retail Banking,Financial Intelligence Unit – India,AML,Retail Banking,Monthly,High
+R102,STR,Suspicious Transaction Report (STR) Summary – Corporate Banking,Financial Intelligence Unit – India,AML,Corporate Banking,Monthly,High
+R103,STR,Suspicious Transaction Report (STR) Summary – Wealth / Private Banking,Financial Intelligence Unit – India,AML,Wealth / Private Banking,Monthly,High
+R104,STR,Suspicious Transaction Report (STR) Summary – Remittances & Payments,Financial Intelligence Unit – India,AML,Remittances & Payments,Monthly,High
+R105,CTR,Cash Transaction Report (CTR) Summary – Retail Banking,Financial Intelligence Unit – India,AML,Retail Banking,Monthly,High
+R106,CTR,Cash Transaction Report (CTR) Summary – Corporate Banking,Financial Intelligence Unit – India,AML,Corporate Banking,Monthly,High
+R107,CTR,Cash Transaction Report (CTR) Summary – Wealth / Private Banking,Financial Intelligence Unit – India,AML,Wealth / Private Banking,Monthly,High
+R108,CTR,Cash Transaction Report (CTR) Summary – Remittances & Payments,Financial Intelligence Unit – India,AML,Remittances & Payments,Monthly,High
+R109,CBWTR,Cross-Border Wire Transfer Report (CBWTR) Summary – Retail Banking,Financial Intelligence Unit – India,AML,Retail Banking,Monthly,High
+R110,CBWTR,Cross-Border Wire Transfer Report (CBWTR) Summary – Corporate Banking,Financial Intelligence Unit – India,AML,Corporate Banking,Monthly,High
+R111,CBWTR,Cross-Border Wire Transfer Report (CBWTR) Summary – Wealth / Private Banking,Financial Intelligence Unit – India,AML,Wealth / Private Banking,Monthly,High
+R112,CBWTR,Cross-Border Wire Transfer Report (CBWTR) Summary – Remittances & Payments,Financial Intelligence Unit – India,AML,Remittances & Payments,Monthly,High
+R113,KYC,KYC / Customer Due Diligence Compliance Report – Retail Banking,Reserve Bank of India,Compliance,Retail Banking,Monthly,High
+R114,KYC,KYC / Customer Due Diligence Compliance Report – Corporate Banking,Reserve Bank of India,Compliance,Corporate Banking,Monthly,High
+R115,KYC,KYC / Customer Due Diligence Compliance Report – Enterprise Compliance,Reserve Bank of India,Compliance,Enterprise Compliance,Monthly,High
+R116,KYC,KYC / Customer Due Diligence Compliance Report – Branch Network,Reserve Bank of India,Compliance,Branch Network,Monthly,High
+R117,SANCT,Sanctions Screening & Name Match Exception Report – Retail Banking,Financial Intelligence Unit – India,AML,Retail Banking,Weekly,High
+R118,SANCT,Sanctions Screening & Name Match Exception Report – Corporate Banking,Financial Intelligence Unit – India,AML,Corporate Banking,Weekly,High
+R119,SANCT,Sanctions Screening & Name Match Exception Report – Wealth / Private Banking,Financial Intelligence Unit – India,AML,Wealth / Private Banking,Weekly,High
+R120,SANCT,Sanctions Screening & Name Match Exception Report – Remittances & Payments,Financial Intelligence Unit – India,AML,Remittances & Payments,Weekly,High
+R121,BS,Balance Sheet Regulatory Return – Standalone Bank,Reserve Bank of India,Finance,Standalone Bank,Monthly,High
+R122,BS,Balance Sheet Regulatory Return – Consolidated Group,Reserve Bank of India,Finance,Consolidated Group,Monthly,High
+R123,BS,Balance Sheet Regulatory Return – Domestic Entity,Reserve Bank of India,Finance,Domestic Entity,Monthly,High
+R124,BS,Balance Sheet Regulatory Return – International Branches,Reserve Bank of India,Finance,International Branches,Monthly,High
+R125,PL,Profit & Loss Regulatory Return – Standalone Bank,Reserve Bank of India,Finance,Standalone Bank,Monthly,High
+R126,PL,Profit & Loss Regulatory Return – Consolidated Group,Reserve Bank of India,Finance,Consolidated Group,Monthly,High
+R127,PL,Profit & Loss Regulatory Return – Domestic Entity,Reserve Bank of India,Finance,Domestic Entity,Monthly,High
+R128,PL,Profit & Loss Regulatory Return – International Branches,Reserve Bank of India,Finance,International Branches,Monthly,High
+R129,GLREC,Trial Balance & GL Reconciliation Report – Standalone Bank,Reserve Bank of India,Finance,Standalone Bank,Monthly,Medium
+R130,GLREC,Trial Balance & GL Reconciliation Report – Consolidated Group,Reserve Bank of India,Finance,Consolidated Group,Monthly,Medium
+R131,GLREC,Trial Balance & GL Reconciliation Report – Domestic Entity,Reserve Bank of India,Finance,Domestic Entity,Monthly,Medium
+R132,GLREC,Trial Balance & GL Reconciliation Report – International Branches,Reserve Bank of India,Finance,International Branches,Monthly,Medium
+R133,RPT,Related Party / Connected Lending Disclosure – Standalone Bank,Reserve Bank of India,Finance,Standalone Bank,Quarterly,Medium
+R134,RPT,Related Party / Connected Lending Disclosure – Consolidated Group,Reserve Bank of India,Finance,Consolidated Group,Quarterly,Medium
+R135,RPT,Related Party / Connected Lending Disclosure – Domestic Entity,Reserve Bank of India,Finance,Domestic Entity,Quarterly,Medium
+R136,SLR,Statutory Investment / SLR Compliance Report – Domestic Treasury,Reserve Bank of India,Treasury,Domestic Treasury,Daily,High
+R137,SLR,Statutory Investment / SLR Compliance Report – International Treasury,Reserve Bank of India,Treasury,International Treasury,Daily,High
+R138,SLR,Statutory Investment / SLR Compliance Report – SLR Portfolio,Reserve Bank of India,Treasury,SLR Portfolio,Daily,High
+R139,BSRDEP,Basic Statistical Return – Deposits – All India,Reserve Bank of India,Statistical,All India,Annual,Medium
+R140,BSRDEP,Basic Statistical Return – Deposits – Metro & Urban Branches,Reserve Bank of India,Statistical,Metro & Urban Branches,Annual,Medium
+R141,BSRDEP,Basic Statistical Return – Deposits – Rural & Semi-Urban Branches,Reserve Bank of India,Statistical,Rural & Semi-Urban Branches,Annual,Medium
+R142,BSRCR,Basic Statistical Return – Credit – All India,Reserve Bank of India,Statistical,All India,Annual,Medium
+R143,BSRCR,Basic Statistical Return – Credit – Metro & Urban Branches,Reserve Bank of India,Statistical,Metro & Urban Branches,Annual,Medium
+R144,BSRCR,Basic Statistical Return – Credit – Rural & Semi-Urban Branches,Reserve Bank of India,Statistical,Rural & Semi-Urban Branches,Annual,Medium
+R145,PSL,Priority Sector Lending Compliance Return – Retail Banking,Reserve Bank of India,Compliance,Retail Banking,Quarterly,Medium
+R146,PSL,Priority Sector Lending Compliance Return – Corporate Banking,Reserve Bank of India,Compliance,Corporate Banking,Quarterly,Medium
+R147,PSL,Priority Sector Lending Compliance Return – Enterprise Compliance,Reserve Bank of India,Compliance,Enterprise Compliance,Quarterly,Medium
+R148,BRSTAT,Branch / Geography Statistical Performance Pack – All India,Reserve Bank of India,Statistical,All India,Quarterly,Low
+R149,BRSTAT,Branch / Geography Statistical Performance Pack – Metro & Urban Branches,Reserve Bank of India,Statistical,Metro & Urban Branches,Quarterly,Low
+R150,BRSTAT,Branch / Geography Statistical Performance Pack – Rural & Semi-Urban Branches,Reserve Bank of India,Statistical,Rural & Semi-Urban Branches,Quarterly,Low

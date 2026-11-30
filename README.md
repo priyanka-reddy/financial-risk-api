@@ -6,10 +6,11 @@ A REST API built with Python and FastAPI that predicts the likelihood of faults 
 
 Regulatory reports depend on many upstream applications, data transformations, reconciliations and manual steps. Weaknesses in any of these (unstable applications, poor data quality, immature controls, heavy manual processing) raise the chance that a report is submitted with errors.
 
-The project has two parts:
+The project has three parts:
 
-1. **ML pipeline** (`src/`, `run_pipeline.py`): builds report-level features from report, application and dependency master data; compares Logistic Regression, Random Forest and XGBoost with stratified cross-validation; trains the best model; evaluates it on a holdout set; and scores every report.
-2. **API** (`main.py`): loads the trained model and serves predictions for new reports and for reports already in the source data.
+1. **Synthetic data generation** (`src/data_generation/`, `generate_data.py`): simulates the report master, application master and report-to-application dependency datasets. Anyone can regenerate the same data, or adapt the logic for their own synthetic scenarios.
+2. **ML pipeline** (`src/`, `run_pipeline.py`): builds report-level features from report, application and dependency master data; compares Logistic Regression, Random Forest and XGBoost with stratified cross-validation; trains the best model; evaluates it on a holdout set; and scores every report.
+3. **API** (`main.py`): loads the trained model and serves predictions for new reports and for reports already in the source data.
 
 **Note:** The model is trained on a *synthetic* fault target (see [Modelling Note](#modelling-note)). Its predictions are illustrative and are not a validated financial or regulatory risk model.
 
@@ -34,8 +35,10 @@ The project has two parts:
 ```text
 financial-risk-api/
 ├── main.py                  # FastAPI app
+├── generate_data.py         # Generate the synthetic source datasets (CLI)
 ├── run_pipeline.py          # Train / evaluate / score (CLI)
 ├── src/
+│   ├── data_generation/     # Report, application and dependency generators
 │   ├── config.py            # Paths, column names, seeds, selection metric, risk bands
 │   ├── pipeline.py          # End-to-end training pipeline
 │   ├── inference.py         # Model loading and prediction for the API
@@ -48,7 +51,8 @@ financial-risk-api/
 │   ├── explainability.py
 │   └── risk_scoring.py
 ├── data/
-│   ├── raw/                 # Input master CSV files (not committed)
+│   ├── reference/           # report_catalogue.csv: the 150 report definitions (committed)
+│   ├── raw/                 # Generated source CSVs (not committed)
 │   └── processed/           # Generated modelling dataset
 ├── outputs/                 # Trained model, metrics, predictions (not committed)
 ├── notebooks/
@@ -67,17 +71,28 @@ conda activate financial-risk-api
 pip install -r requirements.txt
 ```
 
-## Input Data
+## Generate the Data
 
-Place these three source files in `data/raw/`:
+```bash
+python generate_data.py
+# or: python generate_data.py --output-dir path/to/data/raw
+```
 
-- `report_master_150.csv`
-- `application_master_500.csv`
-- `report_dependency_1350.csv`
+This writes three CSVs to `data/raw/`:
 
-They are not included in the repository.
+| File | Rows | How it is built |
+| --- | --- | --- |
+| `report_master_150.csv` | 150 | Report identities (ID, name, report type, regulator, domain, business segment, frequency, criticality) come from `data/reference/report_catalogue.csv`. SLA hours depend on frequency and criticality; data-element counts on domain, criticality and segment; historical fault rate on all of these plus noise. |
+| `application_master_500.csv` | 500 | Application type, regulatory role and criticality are drawn from weighted distributions. Incidents grow with age, criticality and regulatory role; availability falls with incidents and change volume; data quality falls with incidents, manual processing and age, and rises with control maturity. |
+| `report_dependency_1350.csv` | 1,350 | Each report gets 3–18 dependencies based on its complexity, totalling exactly 1,350. Applications are sampled with a preference for types relevant to the report's domain and for core/critical applications; each report includes a Regulatory Reporting application. Dependency type, transformations, reconciliations and manual touchpoints follow the application type and manual-processing level. |
+
+Each generator has a fixed seed (reports 42, applications 43, dependencies 44), so the output is identical on every run. To create a different synthetic scenario, change the seeds, the distributions in `src/data_generation/`, or the report catalogue.
+
+The generated files are not committed; regenerate them with the command above.
 
 ## Train the Model
+
+Generate the data first, then:
 
 ```bash
 python run_pipeline.py
@@ -160,11 +175,11 @@ Validation: `frequency` is one of `Daily`, `Weekly`, `Monthly`, `Quarterly`, `An
 python -m pytest -v
 ```
 
-The tests generate small synthetic datasets with the same schema as the source files, so they do not need the real CSVs. They cover feature engineering, target simulation, model selection, an end-to-end pipeline run, and the API: successful predictions, consistency between `POST /report` and the training features, invalid input, unknown reports and applications, and behaviour when no model is trained.
+The tests generate small synthetic datasets with the same schema as the source files, so they do not need the real CSVs. They cover data generation (reproducibility and generation rules), feature engineering, target simulation, model selection, end-to-end pipeline runs on small and fully generated data, and the API: successful predictions, consistency between `POST /report` and the training features, invalid input, unknown reports and applications, and behaviour when no model is trained.
 
 ## Modelling Note
 
-The original notebook constructs `Fault_Risk_Score`, converts it into `Fault_Probability`, and samples `Faulty_Report` from that probability. `Faulty_Report` is therefore a synthetic target generated from engineered risk assumptions, not an independently observed historical outcome. The model learns patterns in this simulated target, and its metrics should not be read as validated real-world fault prediction performance.
+All source data is synthetic (see [Generate the Data](#generate-the-data)). On top of it, the original notebook constructs `Fault_Risk_Score`, converts it into `Fault_Probability`, and samples `Faulty_Report` from that probability. `Faulty_Report` is therefore a synthetic target generated from engineered risk assumptions, not an independently observed historical outcome. The model learns patterns in this simulated target, and its metrics should not be read as validated real-world fault prediction performance.
 
 `Fault_Risk_Score` and `Fault_Probability` are excluded from model features to avoid target leakage.
 
