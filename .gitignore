@@ -1,7 +1,17 @@
-
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.ipynb_checkpoints/
 .venv/
 venv/
 .env
+.DS_Store
+
+# Generated data and outputs
+data/raw/*.csv
+data/processed/*.csv
+outputs/models/*
+outputs/metrics/*
+outputs/figures/*
+outputs/predictions/*
+!outputs/**/.gitkeep
