@@ -1,22 +1,22 @@
 from pathlib import Path
+
 import pandas as pd
 
-def load_source_data(data_dir="data/raw"):
-    """Load report, application and report-dependency master datasets."""
+from src.config import PROJECT_ROOT, SOURCE_FILES
+
+
+def load_source_data(data_dir=PROJECT_ROOT / "data" / "raw"):
+    """Load the report, application and report-dependency master datasets.
+
+    Returns a ``(reports, applications, dependencies)`` tuple of DataFrames.
+    """
     data_dir = Path(data_dir)
-    paths = {
-        "reports": data_dir / "report_master_150.csv",
-        "applications": data_dir / "application_master_500.csv",
-        "dependencies": data_dir / "report_dependency_1350.csv",
-    }
+    paths = {key: data_dir / filename for key, filename in SOURCE_FILES.items()}
     missing = [str(path) for path in paths.values() if not path.exists()]
     if missing:
         raise FileNotFoundError(
-            "Required source CSV files were not found:\n" + "\n".join(missing)
-            + "\nPlace the three source files in data/raw/."
+            "Required source CSV files were not found:\n"
+            + "\n".join(missing)
+            + f"\nPlace the three source files in {data_dir}."
         )
-    return (
-        pd.read_csv(paths["reports"]),
-        pd.read_csv(paths["applications"]),
-        pd.read_csv(paths["dependencies"]),
-    )
+    return tuple(pd.read_csv(paths[key]) for key in ("reports", "applications", "dependencies"))

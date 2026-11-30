@@ -10,8 +10,11 @@ regulatory-reporting-fault-prediction/
 │   ├── raw/                 # Input master CSV files (not included)
 │   └── processed/           # Generated modelling dataset
 ├── notebooks/
-│   └── 01_data_build_and_target_creation_original.ipynb
+│   ├── 01_data_build_and_target_creation_original.ipynb
+│   └── 02_modular_project_walkthrough.ipynb
 ├── src/
+│   ├── config.py            # Paths, column names, seeds, risk-band thresholds
+│   ├── pipeline.py          # End-to-end orchestration
 │   ├── data_loading.py
 │   ├── feature_engineering.py
 │   ├── target_creation.py
@@ -22,7 +25,8 @@ regulatory-reporting-fault-prediction/
 │   └── risk_scoring.py
 ├── outputs/
 ├── tests/
-├── run_pipeline.py
+├── run_pipeline.py          # CLI entry point
+├── pyproject.toml           # pytest configuration
 ├── requirements.txt
 └── README.md
 ```
@@ -53,15 +57,23 @@ pip install -r requirements.txt
 
 ```bash
 python run_pipeline.py
+# or with custom locations (data dir must contain raw/):
+python run_pipeline.py --data-dir path/to/data --output-dir path/to/outputs
 ```
 
-The pipeline rebuilds the report-level modelling dataset, creates the synthetic fault target, compares Logistic Regression, Random Forest and XGBoost using stratified cross-validation, fits XGBoost (the model selected in the original notebook), evaluates the holdout set, and generates report-level risk scores.
+Paths are resolved relative to the project root, so the pipeline can be run from any working directory.
+
+The pipeline rebuilds the report-level modelling dataset, creates the synthetic fault target, compares Logistic Regression, Random Forest and XGBoost using stratified 5-fold cross-validation on the training set, selects the model with the best mean cross-validated score, fits it, evaluates it on the holdout set, and generates report-level risk scores with it.
+
+The ranking metric is `SELECTION_METRIC` in `src/config.py` (default `ROC_AUC`; also `PR_AUC`, `F1`, `Precision` or `Recall`). The selected model is saved to `outputs/models/final_model_pipeline.joblib`, and its name and score are written to `outputs/metrics/selected_model.json`. Selection uses only cross-validation on the training data, so the holdout test metrics remain an unbiased estimate for the chosen model.
 
 ## Tests
 
 ```bash
 pytest -q
 ```
+
+Tests use small synthetic in-memory datasets with the same schema as the source files, including an end-to-end pipeline run, so they do not require the real CSVs.
 
 ## Important modelling note
 
@@ -71,4 +83,4 @@ The notebook's `Fault_Risk_Score` and `Fault_Probability` columns are excluded f
 
 ## Reproducibility
 
-Random seeds from the original notebook are retained in target creation and model configuration. Model hyperparameters and risk-band cut-offs are also retained.
+Random seeds from the original notebook are retained (using local random generators rather than the global NumPy seed) in target creation and model configuration. Model hyperparameters and risk-band cut-offs are also retained. Because the final model is now chosen by cross-validated score rather than fixed to XGBoost, results differ from the notebook whenever another model scores higher.
