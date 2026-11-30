@@ -68,12 +68,16 @@ financial-risk-api/
 │   ├── raw/                 # Generated source CSVs (not committed)
 │   └── processed/           # Generated modelling dataset (not committed)
 ├── outputs/                 # Trained model, metrics, predictions (not committed)
-├── notebooks/               # Original exploratory notebook and a walkthrough
+├── notebooks/
+│   ├── 02_modular_project_walkthrough.ipynb  # Step-by-step walkthrough; calls src/ only
+│   └── archive/             # Original exploratory notebook (reference only; not run)
 ├── tests/
 ├── pyproject.toml           # pytest configuration
 ├── requirements.txt
 └── README.md
 ```
+
+All the logic that runs lives in `src/`: `generate_data.py`, `run_pipeline.py`, the API (`main.py`) and the tests all use it. The walkthrough notebook only calls `src/` functions. The original notebook in `notebooks/archive/` is kept for reference; nothing runs it, and it no longer matches current behaviour.
 
 ## Setup and Installation
 
